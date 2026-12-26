@@ -12,3 +12,5 @@ Unsent validation checks the 240 character ceiling and exactly one period.
 Unsent readback verification asserts the written file matches the sentence exactly.
 Unsent usage: python3 main.py with MAKEFUN_OUTPUT_DIR set to a writable folder.
 The live badges above track this unsent entry's bounty, rank, and reward.
+
+Entry line is printed by main.py.
